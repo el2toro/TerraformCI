@@ -18,7 +18,6 @@ terraform {
 
 provider "azurerm" {
   features {}
-  skip_provider_registration = true
 }
 
 resource "azurerm_resource_group" "rg" {
@@ -27,7 +26,7 @@ resource "azurerm_resource_group" "rg" {
 }
 
 resource "azurerm_storage_account" "storage" {
-  name                     = "terraformstorage002"
+  name                     = "terraformstorage003"
   location                 = azurerm_resource_group.rg.location
   account_tier             = "Standard"
   resource_group_name      = azurerm_resource_group.rg.name
